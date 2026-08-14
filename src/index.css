@@ -1,0 +1,12 @@
+@import "tailwindcss";
+*{
+    font-family:"Gilroy" ;
+    color: #fff;
+}
+body{
+    background: linear-gradient(135deg,#0f172a,#1e293b);
+}
+#tasklist::-webkit-scrollbar {
+    display: none;
+
+}
